@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Yahia 👋
 
-<!--
-**yehiawael/yehiawael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science and Electronics Engineering student at the University of Bristol, graduating June 2026. Interested in the intersection of hardware and software — FPGA acceleration, embedded systems, and ML systems.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently leading the HDMI display pipeline and CNN quantisation work on a 6-person FPGA-based AI accelerator as my final year project.
+
+Recent coursework:
+- Machine Learning — 79% (First)
+- Computer Graphics — 73% (First)
+
+## Tech I use
+
+**Languages:** Python · C · C++ · Java · Golang · Haskell · Verilog · VHDL
+**ML:** PyTorch · scikit-learn · PyMC
+**Tools:** Vivado · Buildroot · QEMU · AWS · Git · Linux
+
+## Connect
+
+📧 yahiaswelam@outlook.com
+🔗 [LinkedIn](https://www.linkedin.com/in/yahia-swelam-7aa468195/)
+📍 Bristol, UK
